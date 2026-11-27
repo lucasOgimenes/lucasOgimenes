@@ -13,13 +13,16 @@ Mais de 440 testes automatizados
 🔗 Painel · Site do cliente
 
 🛠️ Tecnologias
+
 Front-end: Next.js, React, TypeScript, Tailwind
 Back-end e banco: Supabase (PostgreSQL, Auth, RLS, Edge Functions), Node.js, Python (FastAPI)
 Infra e ferramentas: Vercel, Docker, Turborepo, Git, GitHub Actions
 Suporte: Windows, manutenção de computadores, redes, Office 365 e Google Workspace
 
 📂 Outros projetos
+
 E-Sports Performance Hub: análise de desempenho para times amadores de e-sports, com microsserviços em Python e Node.js e Docker
 
 📫 Contato
+
 E-mail: lucas.gimenes200803@gmail.com
